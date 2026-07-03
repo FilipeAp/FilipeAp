@@ -105,10 +105,13 @@ Engenheiro de Softwere em Formação
 
 </div>
 
-## 🔗 Contato
+<div align="center">
+<h2>🔗 Contato</h2>
 
 [![Contact](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/o-filipe-apolinario/)
 [![Contact](https://skillicons.dev/icons?i=gmail)](mailto:apolinariofilipe643@gmail.com)
+
+</div>
 
 ##
 
