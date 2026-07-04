@@ -106,10 +106,13 @@ Software Engineer in Training
 
 </div>
 
-## 🔗 Contact
+<div align="center">
+<h2>🔗 Contact</h2>
 
 [![Contact](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/o-filipe-apolinario/)
 [![Contact](https://skillicons.dev/icons?i=gmail)](mailto:apolinariofilipe643@gmail.com)
+
+</div>
 
 ##
 
