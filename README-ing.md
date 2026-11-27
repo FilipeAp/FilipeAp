@@ -22,11 +22,11 @@ Software Engineer in Training
 
 #### Studying in this moment:
 
-[![My Skills](https://skillicons.dev/icons?i=java,reaction&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,reaction&theme=dark)](https://skillicons.dev)
 
 #### Workstation Tools:
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,figma,git,github,postman,idea&perline=3)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vscode,figma,git,github,postman,visualstudio&perline=3)](https://skillicons.dev)
 &nbsp;
 &nbsp;
 
